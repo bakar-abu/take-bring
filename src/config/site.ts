@@ -1,10 +1,21 @@
 import { locales, type Locale } from "@/types/locale";
 import { baseUrl } from "@/lib/seo-config";
 
+/** Business marketplace (shipper / carrier / admin) — separate from marketing site. */
+export const appBaseUrl = (
+  process.env.NEXT_PUBLIC_APP_URL ?? "https://bussines-take-bring.vercel.app"
+).replace(/\/+$/, "");
+
 export const siteConfig = {
   name: "Take & Bring",
   legalName: "Take & Bring GmbH",
   url: baseUrl,
+  /** Business platform origin */
+  appUrl: appBaseUrl,
+  appLoginUrl: `${appBaseUrl}/login`,
+  appSignupUrl: `${appBaseUrl}/register`,
+  /** Navbar / hero “Become a business partner” CTA */
+  businessPartnerUrl: appBaseUrl,
   defaultLocale: "ro" as Locale,
   locales,
   contact: {

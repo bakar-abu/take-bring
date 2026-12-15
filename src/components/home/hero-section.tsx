@@ -7,6 +7,7 @@ import {
   HERO_SLIDES,
 } from "@/config/hero";
 import { DeliveryCtaButton } from "@/components/ui/delivery-cta-button";
+import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
@@ -14,6 +15,7 @@ import { PriceCalculator } from "./price-calculator";
 
 export function HeroSection() {
   const tHero = useTranslations("hero");
+  const tNav = useTranslations("nav");
   const tSlide = useTranslations("slideshow");
   const [activeIndex, setActiveIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
@@ -72,10 +74,20 @@ export function HeroSection() {
                   {tHero(activeSlide.headlineKey)}
                 </h1>
               </div>
-              <DeliveryCtaButton
-                label={tHero("getQuote")}
-                className="cta-delivery-btn mt-6"
-              />
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <DeliveryCtaButton
+                  label={tHero("getQuote")}
+                  className="cta-delivery-btn"
+                />
+                <a
+                  href={siteConfig.businessPartnerUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-md border border-white/70 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-white hover:text-logo-bg"
+                >
+                  {tNav("becomeBusinessPartner")}
+                </a>
+              </div>
             </div>
           </div>
 
