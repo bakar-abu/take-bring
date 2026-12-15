@@ -19,9 +19,7 @@
   },
   "dependencies": {
     "@microsoft/clarity": "^1.0.2",
-    "@next/swc-win32-x64-msvc": "^16.2.9",
     "@supabase/supabase-js": "^2.112.0",
-    "@swc/core-win32-x64-msvc": "^1.16.18",
     "@tanstack/react-table": "^8.21.3",
     "@tiptap/extension-link": "^3.28.0",
     "@tiptap/extension-underline": "^3.28.0",
@@ -52,7 +50,7 @@
     "@types/pg": "^8.20.3",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^10.5.0",
+    "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.9",
     "postcss": "^8.5.15",
     "tailwindcss": "^4.3.1",
