@@ -19,7 +19,9 @@
   },
   "dependencies": {
     "@microsoft/clarity": "^1.0.2",
+    "@next/swc-win32-x64-msvc": "^16.2.9",
     "@supabase/supabase-js": "^2.112.0",
+    "@swc/core-win32-x64-msvc": "^1.16.18",
     "@tanstack/react-table": "^8.21.3",
     "@tiptap/extension-link": "^3.28.0",
     "@tiptap/extension-underline": "^3.28.0",

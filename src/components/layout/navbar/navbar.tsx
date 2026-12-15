@@ -176,6 +176,14 @@ export function Navbar() {
 
           <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3">
             <LocaleDropdown />
+            <a
+              href={siteConfig.businessPartnerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden rounded-md border border-primary/40 bg-primary/10 px-2.5 py-1.5 text-[11px] font-semibold text-primary transition hover:bg-primary hover:text-background sm:inline-flex"
+            >
+              {t("becomeBusinessPartner")}
+            </a>
             <DeliveryCtaButton label={t("bookExpressDelivery")} />
           </div>
         </div>
@@ -229,6 +237,17 @@ export function Navbar() {
               >
                 {t("contact")}
               </NavLink>
+              <div className="mt-3 flex flex-col gap-2 border-t border-primary-light/20 pt-3">
+                <a
+                  href={siteConfig.businessPartnerUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-lg border border-primary px-4 py-2 text-center text-sm font-semibold text-primary"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t("becomeBusinessPartner")}
+                </a>
+              </div>
             </div>
           </div>
         </>

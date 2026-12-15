@@ -47,3 +47,6 @@ next-env.d.ts
 
 # Asana bootstrap / seed scripts (local only)
 scripts/asana/
+
+# Local planning / research (never push)
+_local-plans/

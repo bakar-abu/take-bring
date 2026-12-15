@@ -7,6 +7,9 @@
     "blogs": "Blog",
     "contact": "Kontakt",
     "bookExpressDelivery": "Express-Lieferung buchen",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "becomeBusinessPartner": "Geschäftspartner werden",
     "hours": "Montag - Freitag: 7:00 - 20:00 Uhr"
   },
   "locale": {
